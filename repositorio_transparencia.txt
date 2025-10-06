@@ -1,0 +1,48 @@
+REPOSITORIO DE TRANSPARENCIA
+
+OpenAI. (2025). gpt-4o-mini: Creación de base de datos en español y pistas asociadas. https://openai.com/es-ES/
+-	Prompt: Eres un asistente que responde estrictamente en JSON. Para la palabra '{palabra}':
+    1. Da una definición breve para un crucigrama con cada una de las temperaturas: {temperaturas} sobre 1 de creatividad.
+       La definición NO debe contener la palabra definida.
+    2. Clasifica la palabra según su frecuencia de uso en el lenguaje español (Alto, Medio, Bajo) de dicha palabra en el lenguaje español. Tomando en cuenta:
+
+      - Alto: Palabras muy comunes que aparecen con frecuencia en conversaciones diarias, textos generales, noticias y literatura popular.
+      - Medio: Palabras usadas con cierta regularidad, pero no en el habla cotidiana común, suelen aparecer en contextos más específicos o técnicos.
+      - Bajo: Palabras poco comunes, arcaísmos, términos especializados, regionalismos o que se encuentran principalmente en textos literarios o científicos.
+
+    Responde SOLO en JSON con esta estructura:
+    {{
+        "definiciones": {{
+            "0.2": "Definición...",
+            "0.7": "Definición..."
+        }},
+        "frecuencia": "Alto|Medio|Bajo"
+    }}
+	Uso: Mediante este prompt, se introducen con un bucle for todas las palabras del diccionario en español y se obtienen las pistas asociadas y grados
+	     de uso en el lenguaje español. Es necesario para construir la base de datos que se usa en el trabajo.
+
+
+
+Microsoft. (2025). Copilot: Asistente de código JavaScript y HTML. https://www.microsoft.com
+-	Prompt: En JavaScript, necesito hacer una conexión funcional con MongoDB para guardar datos directamente desde mi aplicación. Muestrame ejemplos de
+	        código en el entorno de Django, especificando los archivos donde se realiza cada acción.
+	Uso: Realizar la conexión a MongoDB mediante JavaScript
+-	Prompt: En CSS/HTML necesito estilos para centrar textos en una tabla
+	Uso: Centrar letras del crucigrama
+-	Prompt: Muestrame ejemplos de funciones asíncronas en JavaScript y explícame su funcionamiento en la lógica de un código (cuándo espera, cómo devuelve
+		la promesa, etc...)
+	Uso: Aprender sobre funciones asíncronas para usarlas en la resolución del crucigrama
+-	Prompt: Cómo puedo capturar el estado de mi aplicación y convertir la imagen a base64. Dame un ejemplo funcional.
+	Uso: Poder guardar imágenes en MongoDB desde la aplicación DJango
+
+
+
+OpenAI. (2025). ChatGPT: Reformato de texto para ofrecer un formato más académico. Ejemplos de código en Python para análisis de datos. https://chatgpt.com/
+-	Prompt: Reformula el siguiente texto: "[texto]" para hacerlo más adecuado a un formato académico
+	Uso: Evitar lenguaje no académico en el trabajo, uso de mejores conectores de texto, introductores... Usado con moderación para tomar ideas de palabras
+	     y siempre con texto preexistente
+-	Prompt: Necesito una expresión regular para normalizar [texto] en Python. Dame la expresión y un ejemplo de lo que hace.
+	Uso: Búsqueda de expresiones regulares para fases del proceso KDD
+-	Prompt: Dame ejemplos de modelos multilingües que incluyan el español y una descripción de sus características. Lo necesito para hacer embeddings
+		semánticos y kmeans
+	Uso: Ayuda para buscar modelos aptos para realizar KMeans que satisfagan los requisitos del trabajo
